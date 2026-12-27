@@ -1,0 +1,9 @@
+{
+  "name": "keyfabric-dependabot-lifecycle-synthetic",
+  "version": "0.0.0",
+  "private": true,
+  "description": "一次性 Dependabot 告警与修复 PR 生命周期合成夹具，无产品代码或生产依赖。",
+  "dependencies": {
+    "lodash": "4.17.15"
+  }
+}
